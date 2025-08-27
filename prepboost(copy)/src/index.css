@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+body {
+  background-color: #161616;
+  color: #f0f0f0;
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+}
+
+.selector-box {
+  @apply block p-3 my-2 rounded-xl cursor-pointer border transition-all duration-300;
+
+  color: #ffffffcc; /* slightly transparent white */
+  border: 1px solid #ffffff33;
+  background: linear-gradient(135deg, #ffffff08, #ffffff05);
+}
+
+.selector-box:hover {
+  border-color: #ffffff88;
+  background: linear-gradient(135deg, #ffffff15, #ffffff08);
+  color: #ffffffee;
+}
+
+.selector-box input {
+  @apply mr-2 accent-green-500;
+}
+
+.selector-details {
+  @apply bg-transparent border border-white/20 rounded-xl p-4 mb-6;
+  color: #ffffffdd;
+}
+
+.selector-summary {
+  @apply text-xl font-semibold cursor-pointer;
+}
+
+/* .button {
+  @apply mt-6 px-6 py-2 rounded-lg border border-white/30 text-white transition duration-300;
+  background: linear-gradient(to right, #ffffff11, #ffffff05);
+}
+
+.button:hover {
+  border-color: #ffffff99;
+  background: linear-gradient(to right, #ffffff22, #ffffff10);
+} */

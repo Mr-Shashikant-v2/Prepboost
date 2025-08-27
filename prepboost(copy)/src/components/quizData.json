@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "question": "What is the full form of ICT?",
+    "options": [
+      "Information and Coding Technology",
+      "Internet and Communication Tool",
+      "Information and Communication Technology",
+      "International Computer Technology"
+    ],
+    "answer": "Information and Communication Technology",
+    "answerIndex": 2,
+    "topic": "ICT Basics"
+  },
+  {
+    "id": 2,
+    "question": "True or False: ICT allows people to communicate only within their local area.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "answerIndex": 1,
+    "topic": "ICT Applications"
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is NOT an example of ICT resource?",
+    "options": [
+      "Monitor",
+      "Spreadsheet software",
+      "Printer cable",
+      "Stapler"
+    ],
+    "answer": "Stapler",
+    "answerIndex": 3,
+    "topic": "ICT Resources"
+  },
+  {
+    "id": 4,
+    "question": "What does a Supervisory Program in an OS do?",
+    "options": [
+      "Manages file locations",
+      "Controls all operations of the OS and running applications",
+      "Saves user data",
+      "Executes games"
+    ],
+    "answer": "Controls all operations of the OS and running applications",
+    "answerIndex": 1,
+    "topic": "Key Components of OS"
+  },
+  {
+    "id": 5,
+    "question": "Which of these is NOT a function of memory management?",
+    "options": [
+      "Allocating memory",
+      "Freeing memory",
+      "Transmitting files over the internet",
+      "Tracking memory usage"
+    ],
+    "answer": "Transmitting files over the internet",
+    "answerIndex": 2,
+    "topic": "Functions of Operating System"
+  },
+  {
+    "id": 6,
+    "question": "True or False: A multi-user operating system allows only one user at a time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "answerIndex": 1,
+    "topic": "Operating System Classification"
+  },
+  {
+    "id": 7,
+    "question": "What is booting in terms of an operating system?",
+    "options": [
+      "Loading the web browser",
+      "Starting the operating system",
+      "Deleting files",
+      "Connecting to a printer"
+    ],
+    "answer": "Starting the operating system",
+    "answerIndex": 1,
+    "topic": "Functions of Operating System"
+  },
+  {
+    "id": 8,
+    "question": "Which type of OS allows a user to interact using visual elements like icons and buttons?",
+    "options": [
+      "Real-Time OS",
+      "Multi-User OS",
+      "GUI",
+      "CUI"
+    ],
+    "answer": "GUI",
+    "answerIndex": 2,
+    "topic": "Operating System Interfaces"
+  },
+  {
+    "id": 9,
+    "question": "In ICT, what does the term 'networking' typically refer to?",
+    "options": [
+      "Using social media",
+      "Connecting computers to share information",
+      "Typing documents",
+      "Building hardware"
+    ],
+    "answer": "Connecting computers to share information",
+    "answerIndex": 1,
+    "topic": "ICT Basics"
+  },
+  {
+    "id": 10,
+    "question": "Which one of these is classified as system software?",
+    "options": [
+      "Spreadsheet",
+      "Browser",
+      "Operating System",
+      "Presentation software"
+    ],
+    "answer": "Operating System",
+    "answerIndex": 2,
+    "topic": "Computer Software"
+  }
+]

@@ -1,0 +1,2598 @@
+[
+  {
+    "id": 0,
+    "text": "What does ICT stand for?",
+    "options": [
+      "Information and Communication Technology",
+      "Internet and Computer Technology",
+      "Integrated Circuit Technology",
+      "Information Control Technology"
+    ],
+    "answer": "Information and Communication Technology",
+    "answerIndex": 0,
+    "topic": "ICT Skills"
+  },
+  {
+    "id": 1,
+    "text": "ICT skills provide the ability to access and utilize resources which are primarily based on ______.",
+    "options": [
+      "computer system",
+      "mobile phones",
+      "televisions",
+      "printers"
+    ],
+    "answer": "computer system",
+    "answerIndex": 0,
+    "topic": "ICT Skills"
+  },
+  {
+    "id": 2,
+    "text": "A computer is an electronic device that takes input, processes it, and returns output. This statement is ______.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System"
+  },
+  {
+    "id": 3,
+    "text": "The two major components of a computer system are hardware and ______.",
+    "options": [
+      "software",
+      "firmware",
+      "malware",
+      "hardware"
+    ],
+    "answer": "software",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System"
+  },
+  {
+    "id": 4,
+    "text": "Hardware refers to the physical components that can be touched and felt, such as ______.",
+    "options": [
+      "mouse, keyboard, monitor",
+      "operating system",
+      "applications",
+      "programs"
+    ],
+    "answer": "mouse, keyboard, monitor",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Hardware"
+  },
+  {
+    "id": 5,
+    "text": "Fill in the blank: Software refers to the set of instructions given to the computer to perform specific ______.",
+    "options": [
+      "tasks",
+      "operations",
+      "functions",
+      "commands"
+    ],
+    "answer": "tasks",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Software"
+  },
+  {
+    "id": 6,
+    "text": "The most essential software without which a computer cannot function is the ______.",
+    "options": [
+      "Operating System",
+      "Word Processor",
+      "Browser",
+      "Antivirus"
+    ],
+    "answer": "Operating System",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Software"
+  },
+  {
+    "id": 7,
+    "text": "Fill in the blank: An operating system provides an interface to use the resources of the computer system effectively and ______.",
+    "options": [
+      "efficiently",
+      "quickly",
+      "securely",
+      "safely"
+    ],
+    "answer": "efficiently",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 8,
+    "text": "The operating system is executed when a computer is ______.",
+    "options": [
+      "switched ON",
+      "switched OFF",
+      "restarted",
+      "updated"
+    ],
+    "answer": "switched ON",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 9,
+    "text": "Fill in the blank: Operating system performs basic tasks like booting the system and recognizing ______.",
+    "options": [
+      "input",
+      "output",
+      "processes",
+      "memory"
+    ],
+    "answer": "input",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 10,
+    "text": "The programs that make up the operating system include Control Program, Supervisory Program, and ______.",
+    "options": [
+      "Service Program",
+      "Application Program",
+      "User Program",
+      "Hardware Program"
+    ],
+    "answer": "Service Program",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 11,
+    "text": "Fill in the blank: Control Program controls and manages all the hardware and ______ resources.",
+    "options": [
+      "memory",
+      "process",
+      "file",
+      "security"
+    ],
+    "answer": "memory",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Control Program"
+  },
+  {
+    "id": 12,
+    "text": "Supervisory Program controls operations of operating system and ______ programs.",
+    "options": [
+      "application",
+      "system",
+      "utility",
+      "control"
+    ],
+    "answer": "application",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Supervisory Program"
+  },
+  {
+    "id": 13,
+    "text": "Service Program enables proper interaction providing service to the ______.",
+    "options": [
+      "users",
+      "system",
+      "hardware",
+      "applications"
+    ],
+    "answer": "users",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Service Program"
+  },
+  {
+    "id": 14,
+    "text": "The operating system sets the standard for the ______ programs that run on the computer.",
+    "options": [
+      "application",
+      "system",
+      "utility",
+      "control"
+    ],
+    "answer": "application",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 15,
+    "text": "One function of the operating system is ______ Management, which controls input-output devices.",
+    "options": [
+      "Device",
+      "Process",
+      "Memory",
+      "Security"
+    ],
+    "answer": "Device",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions"
+  },
+  {
+    "id": 16,
+    "text": "Fill in the blank: Process Management handles scheduling, synchronization, suspension, and ______ of processes.",
+    "options": [
+      "resumption",
+      "termination",
+      "initiation",
+      "execution"
+    ],
+    "answer": "resumption",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > Process Management"
+  },
+  {
+    "id": 17,
+    "text": "Memory Management coordinates and controls the use of ______ in a computer system.",
+    "options": [
+      "memory",
+      "processes",
+      "files",
+      "devices"
+    ],
+    "answer": "memory",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > Memory Management"
+  },
+  {
+    "id": 18,
+    "text": "Security Management protects information against destruction and unauthorized ______.",
+    "options": [
+      "usage",
+      "access",
+      "modification",
+      "deletion"
+    ],
+    "answer": "usage",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > Security Management"
+  },
+  {
+    "id": 19,
+    "text": "File Management performs retrieving, storing, renaming, ______ files.",
+    "options": [
+      "deleting",
+      "creating",
+      "editing",
+      "viewing"
+    ],
+    "answer": "deleting",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > File Management"
+  },
+  {
+    "id": 20,
+    "text": "User Interface allows easy access and use of the ______.",
+    "options": [
+      "software",
+      "hardware",
+      "system",
+      "network"
+    ],
+    "answer": "software",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > User Interface"
+  },
+  {
+    "id": 21,
+    "text": "Operating systems can be classified on the basis of Interface, Number of Users, and ______.",
+    "options": [
+      "Processing",
+      "Memory",
+      "Security",
+      "File"
+    ],
+    "answer": "Processing",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification"
+  },
+  {
+    "id": 22,
+    "text": "CUI stands for ______ User Interface.",
+    "options": [
+      "Character",
+      "Graphical",
+      "Command",
+      "Console"
+    ],
+    "answer": "Character",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > CUI"
+  },
+  {
+    "id": 23,
+    "text": "Examples of CUI operating systems are PC-DOS, MS-DOS, and ______.",
+    "options": [
+      "UNIX",
+      "Windows",
+      "Linux",
+      "Solaris"
+    ],
+    "answer": "UNIX",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > CUI"
+  },
+  {
+    "id": 24,
+    "text": "GUI stands for Graphical User ______.",
+    "options": [
+      "Interface",
+      "Interaction",
+      "Input",
+      "Icon"
+    ],
+    "answer": "Interface",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > GUI"
+  },
+  {
+    "id": 25,
+    "text": "Examples of GUI include Windows XP, Windows Vista, and Linux ______ like Ubuntu.",
+    "options": [
+      "variants",
+      "distributions",
+      "versions",
+      "editions"
+    ],
+    "answer": "variants",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > GUI"
+  },
+  {
+    "id": 26,
+    "text": "A single-user operating system provides access to a ______ user at a time.",
+    "options": [
+      "single",
+      "multiple",
+      "concurrent",
+      "network"
+    ],
+    "answer": "single",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Number of Users > Single-user"
+  },
+  {
+    "id": 27,
+    "text": "Multi-user operating systems allow access to two or more ______.",
+    "options": [
+      "users",
+      "processes",
+      "programs",
+      "devices"
+    ],
+    "answer": "users",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Number of Users > Multi-user"
+  },
+  {
+    "id": 28,
+    "text": "Uni-Processing allows single processing on a single ______.",
+    "options": [
+      "processor",
+      "user",
+      "task",
+      "program"
+    ],
+    "answer": "processor",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Processing > Uni-Processing"
+  },
+  {
+    "id": 29,
+    "text": "Multi-Processing supports simultaneous processing of more than one ______.",
+    "options": [
+      "program",
+      "user",
+      "task",
+      "processor"
+    ],
+    "answer": "program",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Processing > Multi-Processing"
+  },
+  {
+    "id": 30,
+    "text": "Multi-Tasking allows working on more than one application by ______ among them.",
+    "options": [
+      "switching",
+      "sharing",
+      "processing",
+      "scheduling"
+    ],
+    "answer": "switching",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Other > Multi-Tasking"
+  },
+  {
+    "id": 31,
+    "text": "Distributed Operating System processes in more than one location with shared ______.",
+    "options": [
+      "access",
+      "processing",
+      "memory",
+      "files"
+    ],
+    "answer": "access",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Other > Distributed"
+  },
+  {
+    "id": 32,
+    "text": "Real Time Operating System produces response within a specified ______.",
+    "options": [
+      "time",
+      "process",
+      "memory",
+      "file"
+    ],
+    "answer": "time",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Other > Real Time"
+  },
+  {
+    "id": 33,
+    "text": "Popular operating systems include DOS, UNIX, Solaris, and Microsoft ______.",
+    "options": [
+      "Windows",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "answer": "Windows",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems"
+  },
+  {
+    "id": 34,
+    "text": "UNIX was developed in 1969 at AT&T ______ Labs.",
+    "options": [
+      "Bell",
+      "Sun",
+      "Oracle",
+      "Microsoft"
+    ],
+    "answer": "Bell",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX"
+  },
+  {
+    "id": 35,
+    "text": "UNIX was re-coded in ______ language by 1973.",
+    "options": [
+      "C",
+      "Assembly",
+      "Java",
+      "Python"
+    ],
+    "answer": "C",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX"
+  },
+  {
+    "id": 36,
+    "text": "UNIX OS consists of kernel, standard utility programs, and system ______ files.",
+    "options": [
+      "configuration",
+      "application",
+      "control",
+      "service"
+    ],
+    "answer": "configuration",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX"
+  },
+  {
+    "id": 37,
+    "text": "UNIX is a Multi ______ operating system.",
+    "options": [
+      "User",
+      "Tasking",
+      "Processing",
+      "Distributed"
+    ],
+    "answer": "User",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX > Features"
+  },
+  {
+    "id": 38,
+    "text": "UNIX is a ______ operating system allowing many applications at once.",
+    "options": [
+      "Multitasking",
+      "Multiuser",
+      "Distributed",
+      "Real Time"
+    ],
+    "answer": "Multitasking",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX > Features"
+  },
+  {
+    "id": 39,
+    "text": "UNIX has a hierarchical ______ structure.",
+    "options": [
+      "directory",
+      "file",
+      "process",
+      "memory"
+    ],
+    "answer": "directory",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX > Features"
+  },
+  {
+    "id": 40,
+    "text": "UNIX is a ______ operating system.",
+    "options": [
+      "portable",
+      "proprietary",
+      "closed source",
+      "single user"
+    ],
+    "answer": "portable",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX > Features"
+  },
+  {
+    "id": 41,
+    "text": "Solaris is a Unix based OS developed by Sun ______.",
+    "options": [
+      "Microsystems",
+      "Bell Labs",
+      "Oracle",
+      "Microsoft"
+    ],
+    "answer": "Microsystems",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 42,
+    "text": "Solaris was called ______ during 1993.",
+    "options": [
+      "SunOS",
+      "UNIX",
+      "Linux",
+      "Windows"
+    ],
+    "answer": "SunOS",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 43,
+    "text": "Solaris is known for its ______ and innovative features.",
+    "options": [
+      "scalability",
+      "portability",
+      "security",
+      "user interface"
+    ],
+    "answer": "scalability",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 44,
+    "text": "Solaris supports symmetric ______.",
+    "options": [
+      "multiprocessing",
+      "multitasking",
+      "multiuser",
+      "distributed"
+    ],
+    "answer": "multiprocessing",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 45,
+    "text": "OpenSolaris was released in ______ 2005.",
+    "options": [
+      "June",
+      "January",
+      "August",
+      "October"
+    ],
+    "answer": "June",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 46,
+    "text": "Microsoft Windows is a ______ user interface OS.",
+    "options": [
+      "graphical",
+      "character",
+      "command",
+      "text"
+    ],
+    "answer": "graphical",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows"
+  },
+  {
+    "id": 47,
+    "text": "Windows was developed during ______.",
+    "options": [
+      "1985",
+      "1969",
+      "1991",
+      "2005"
+    ],
+    "answer": "1985",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows"
+  },
+  {
+    "id": 48,
+    "text": "The latest version of Windows is Windows ______ released on October 5, 2021.",
+    "options": [
+      "11",
+      "10",
+      "8",
+      "7"
+    ],
+    "answer": "11",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows"
+  },
+  {
+    "id": 49,
+    "text": "Windows is a ______-friendly operating system.",
+    "options": [
+      "user",
+      "network",
+      "multi",
+      "task"
+    ],
+    "answer": "user",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows > Features"
+  },
+  {
+    "id": 50,
+    "text": "Windows provides ______-tasking feature.",
+    "options": [
+      "Multi",
+      "Single",
+      "Uni",
+      "Distributed"
+    ],
+    "answer": "Multi",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows > Features"
+  },
+  {
+    "id": 51,
+    "text": "Windows is available in ______ form.",
+    "options": [
+      "GUI",
+      "CUI",
+      "CLI",
+      "TUI"
+    ],
+    "answer": "GUI",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows > Features"
+  },
+  {
+    "id": 52,
+    "text": "Windows is ______ friendly.",
+    "options": [
+      "network",
+      "user",
+      "multi",
+      "task"
+    ],
+    "answer": "network",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows > Features"
+  },
+  {
+    "id": 53,
+    "text": "GNU-Linux is similar to Windows with exceptional ______.",
+    "options": [
+      "features",
+      "interfaces",
+      "programs",
+      "kernels"
+    ],
+    "answer": "features",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux"
+  },
+  {
+    "id": 54,
+    "text": "Linux operating system is ______ source.",
+    "options": [
+      "open",
+      "closed",
+      "proprietary",
+      "commercial"
+    ],
+    "answer": "open",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux"
+  },
+  {
+    "id": 55,
+    "text": "UNIX was developed by Ken Thompson and Dennis ______ in 1969.",
+    "options": [
+      "Ritchie",
+      "Torvalds",
+      "Stallman",
+      "Tanenbaum"
+    ],
+    "answer": "Ritchie",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > History"
+  },
+  {
+    "id": 56,
+    "text": "GNU project was started by Richard ______ in 1984.",
+    "options": [
+      "Stallman",
+      "Torvalds",
+      "Thompson",
+      "Ritchie"
+    ],
+    "answer": "Stallman",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > History"
+  },
+  {
+    "id": 57,
+    "text": "Minix was developed by Andrew S. ______ in 1984.",
+    "options": [
+      "Tanenbaum",
+      "Torvalds",
+      "Stallman",
+      "Thompson"
+    ],
+    "answer": "Tanenbaum",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > History"
+  },
+  {
+    "id": 58,
+    "text": "Linux kernel was developed by Linus ______ in 1991.",
+    "options": [
+      "Torvalds",
+      "Stallman",
+      "Tanenbaum",
+      "Thompson"
+    ],
+    "answer": "Torvalds",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > History"
+  },
+  {
+    "id": 59,
+    "text": "First functional Linux version released in ______.",
+    "options": [
+      "1994",
+      "1991",
+      "1984",
+      "1969"
+    ],
+    "answer": "1994",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > History"
+  },
+  {
+    "id": 60,
+    "text": "Tux the ______ is Linux mascot.",
+    "options": [
+      "penguin",
+      "dog",
+      "cat",
+      "bird"
+    ],
+    "answer": "penguin",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux"
+  },
+  {
+    "id": 61,
+    "text": "Linux distribution is built on Linux ______.",
+    "options": [
+      "kernel",
+      "shell",
+      "interface",
+      "system"
+    ],
+    "answer": "kernel",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Distributions"
+  },
+  {
+    "id": 62,
+    "text": "Well-known Linux distributions include Slackware, Mandrake, ______ Hat.",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Black"
+    ],
+    "answer": "Red",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Distributions"
+  },
+  {
+    "id": 63,
+    "text": "BOSS is Indian distribution developed by ______.",
+    "options": [
+      "CDAC",
+      "Oracle",
+      "Sun",
+      "Microsoft"
+    ],
+    "answer": "CDAC",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Distributions"
+  },
+  {
+    "id": 64,
+    "text": "Linux is a ______-tasking OS.",
+    "options": [
+      "Multi",
+      "Single",
+      "Uni",
+      "Real"
+    ],
+    "answer": "Multi",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 65,
+    "text": "Linux provides easy accessibility to ______ components.",
+    "options": [
+      "network",
+      "hardware",
+      "software",
+      "file"
+    ],
+    "answer": "network",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 66,
+    "text": "Linux is a Multi ______ OS.",
+    "options": [
+      "User",
+      "Tasking",
+      "Processing",
+      "Threading"
+    ],
+    "answer": "User",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 67,
+    "text": "Linux is an ______ Source OS.",
+    "options": [
+      "Open",
+      "Closed",
+      "Proprietary",
+      "Commercial"
+    ],
+    "answer": "Open",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 68,
+    "text": "Linux has a strong ______ system.",
+    "options": [
+      "security",
+      "file",
+      "process",
+      "memory"
+    ],
+    "answer": "security",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 69,
+    "text": "Linux is portable and reliable with less risk of ______.",
+    "options": [
+      "crash",
+      "virus",
+      "slowdown",
+      "error"
+    ],
+    "answer": "crash",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux > Features"
+  },
+  {
+    "id": 70,
+    "text": "Mobile OS manage cellular and wireless network ______.",
+    "options": [
+      "connectivity",
+      "security",
+      "processing",
+      "memory"
+    ],
+    "answer": "connectivity",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems"
+  },
+  {
+    "id": 71,
+    "text": "Examples of mobile OS are Android, iOS, ______.",
+    "options": [
+      "Symbian",
+      "UNIX",
+      "DOS",
+      "Solaris"
+    ],
+    "answer": "Symbian",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems"
+  },
+  {
+    "id": 72,
+    "text": "Android is ______-based mobile OS.",
+    "options": [
+      "Linux",
+      "UNIX",
+      "Windows",
+      "iOS"
+    ],
+    "answer": "Linux",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 73,
+    "text": "Android was purchased by ______ in 2005.",
+    "options": [
+      "Google",
+      "Apple",
+      "Microsoft",
+      "Oracle"
+    ],
+    "answer": "Google",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 74,
+    "text": "Android was released in 2007 during formation of Open Handset ______.",
+    "options": [
+      "Alliance",
+      "Consortium",
+      "Group",
+      "Association"
+    ],
+    "answer": "Alliance",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 75,
+    "text": "Latest Android is Android 14 codename Upside Down ______.",
+    "options": [
+      "Cake",
+      "Pie",
+      "Lollipop",
+      "Oreo"
+    ],
+    "answer": "Cake",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 76,
+    "text": "Symbian is designed for ______.",
+    "options": [
+      "smartphones",
+      "computers",
+      "tablets",
+      "laptops"
+    ],
+    "answer": "smartphones",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Symbian"
+  },
+  {
+    "id": 77,
+    "text": "Symbian combines middleware with wireless ______.",
+    "options": [
+      "communications",
+      "networks",
+      "devices",
+      "protocols"
+    ],
+    "answer": "communications",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Symbian"
+  },
+  {
+    "id": 78,
+    "text": "Symbian was popular until end of ______ overtaken by Android.",
+    "options": [
+      "2010",
+      "2005",
+      "2015",
+      "2020"
+    ],
+    "answer": "2010",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Symbian"
+  },
+  {
+    "id": 79,
+    "text": "Desktop opens when logging on to ______ OS.",
+    "options": [
+      "GUI",
+      "CUI",
+      "CLI",
+      "TUI"
+    ],
+    "answer": "GUI",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Desktop"
+  },
+  {
+    "id": 80,
+    "text": "Icons represent files, folders, ______.",
+    "options": [
+      "programs",
+      "systems",
+      "hardware",
+      "networks"
+    ],
+    "answer": "programs",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons"
+  },
+  {
+    "id": 81,
+    "text": "In Linux, link to directories and files icon is ______.",
+    "options": [
+      "Computer",
+      "This PC",
+      "Trash",
+      "Recycle Bin"
+    ],
+    "answer": "Computer",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons > In Linux"
+  },
+  {
+    "id": 82,
+    "text": "In Windows, main system folder is This ______.",
+    "options": [
+      "PC",
+      "Computer",
+      "Bin",
+      "Trash"
+    ],
+    "answer": "PC",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons > In Windows"
+  },
+  {
+    "id": 83,
+    "text": "Trash in Linux stores deleted ______.",
+    "options": [
+      "files or folders",
+      "programs",
+      "hardware",
+      "networks"
+    ],
+    "answer": "files or folders",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons > In Linux"
+  },
+  {
+    "id": 84,
+    "text": "Recycle Bin in Windows stores deleted ______.",
+    "options": [
+      "files or folders",
+      "programs",
+      "hardware",
+      "networks"
+    ],
+    "answer": "files or folders",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons > In Windows"
+  },
+  {
+    "id": 85,
+    "text": "Panel in Linux or Taskbar in Windows to open/close ______.",
+    "options": [
+      "programs",
+      "files",
+      "folders",
+      "systems"
+    ],
+    "answer": "programs",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Panel/Taskbar"
+  },
+  {
+    "id": 86,
+    "text": "System Tray displays icons of applications in temporary ______.",
+    "options": [
+      "memory",
+      "storage",
+      "disk",
+      "drive"
+    ],
+    "answer": "memory",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > System Tray"
+  },
+  {
+    "id": 87,
+    "text": "Clock displays current date and ______.",
+    "options": [
+      "time",
+      "day",
+      "month",
+      "year"
+    ],
+    "answer": "time",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Clock"
+  },
+  {
+    "id": 88,
+    "text": "Main Menu/Start Button accesses standard applications and ______.",
+    "options": [
+      "commands",
+      "files",
+      "folders",
+      "hardware"
+    ],
+    "answer": "commands",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Main Menu/Start Button"
+  },
+  {
+    "id": 89,
+    "text": "To run application, click Main Menu/Start and select ______.",
+    "options": [
+      "program",
+      "file",
+      "folder",
+      "system"
+    ],
+    "answer": "program",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Running an Application"
+  },
+  {
+    "id": 90,
+    "text": "Active window is where user is ______.",
+    "options": [
+      "working",
+      "opening",
+      "closing",
+      "minimizing"
+    ],
+    "answer": "working",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Running an Application"
+  },
+  {
+    "id": 91,
+    "text": "Interface screen components include Title Bar, Menu Bar, ______ Bar.",
+    "options": [
+      "Status",
+      "Tool",
+      "Scroll",
+      "Frame"
+    ],
+    "answer": "Status",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen"
+  },
+  {
+    "id": 92,
+    "text": "Minimize reduces size of opened ______.",
+    "options": [
+      "screen",
+      "window",
+      "program",
+      "file"
+    ],
+    "answer": "screen",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Minimize"
+  },
+  {
+    "id": 93,
+    "text": "Maximize enlarges window to full ______ area.",
+    "options": [
+      "desktop",
+      "screen",
+      "monitor",
+      "panel"
+    ],
+    "answer": "desktop",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Maximize"
+  },
+  {
+    "id": 94,
+    "text": "Restore brings window to original ______.",
+    "options": [
+      "size",
+      "position",
+      "color",
+      "shape"
+    ],
+    "answer": "size",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Restore"
+  },
+  {
+    "id": 95,
+    "text": "Close closes opened application ______.",
+    "options": [
+      "window",
+      "screen",
+      "program",
+      "file"
+    ],
+    "answer": "window",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Close"
+  },
+  {
+    "id": 96,
+    "text": "Menu Bar contains ______ with options.",
+    "options": [
+      "menus",
+      "icons",
+      "buttons",
+      "bars"
+    ],
+    "answer": "menus",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Menu Bar"
+  },
+  {
+    "id": 97,
+    "text": "Frame is movable, re-sizable ______ of window.",
+    "options": [
+      "border",
+      "bar",
+      "panel",
+      "area"
+    ],
+    "answer": "border",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Frame"
+  },
+  {
+    "id": 98,
+    "text": "Status Bar displays cursor position, page ______.",
+    "options": [
+      "number",
+      "count",
+      "size",
+      "type"
+    ],
+    "answer": "number",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Status Bar"
+  },
+  {
+    "id": 99,
+    "text": "Scroll Bars move contents up-down or ______-left.",
+    "options": [
+      "right",
+      "up",
+      "down",
+      "horizontal"
+    ],
+    "answer": "right",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Scroll Bars"
+  },
+  {
+    "id": 100,
+    "text": "File System arranges set of files/folders with their ______.",
+    "options": [
+      "names",
+      "extensions",
+      "types",
+      "sizes"
+    ],
+    "answer": "names",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System"
+  },
+  {
+    "id": 101,
+    "text": "Common file systems are FAT, NTFS, ______.",
+    "options": [
+      "EXT",
+      "HFS",
+      "APFS",
+      "exFAT"
+    ],
+    "answer": "EXT",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System"
+  },
+  {
+    "id": 102,
+    "text": "FAT stands for File Allocation ______.",
+    "options": [
+      "Table",
+      "System",
+      "Technology",
+      "Extension"
+    ],
+    "answer": "Table",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > FAT"
+  },
+  {
+    "id": 103,
+    "text": "NTFS is used in Microsoft ______.",
+    "options": [
+      "Windows",
+      "Linux",
+      "UNIX",
+      "Solaris"
+    ],
+    "answer": "Windows",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > NTFS"
+  },
+  {
+    "id": 104,
+    "text": "EXT is used in ______.",
+    "options": [
+      "Linux",
+      "Windows",
+      "UNIX",
+      "Solaris"
+    ],
+    "answer": "Linux",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > EXT"
+  },
+  {
+    "id": 105,
+    "text": "Open Document Text extension is ______. ",
+    "options": [
+      ".odt",
+      ".doc",
+      ".txt",
+      ".pdf"
+    ],
+    "answer": ".odt",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > File Extensions"
+  },
+  {
+    "id": 106,
+    "text": "To check file system, right click My Computer and select ______.",
+    "options": [
+      "Manage",
+      "Properties",
+      "Open",
+      "Explore"
+    ],
+    "answer": "Manage",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > Check File System"
+  },
+  {
+    "id": 107,
+    "text": "File Management organizes files in ______.",
+    "options": [
+      "folders",
+      "drives",
+      "disks",
+      "systems"
+    ],
+    "answer": "folders",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File Management"
+  },
+  {
+    "id": 108,
+    "text": "Keep computer away from direct heat and ______.",
+    "options": [
+      "sunlight",
+      "dust",
+      "water",
+      "food"
+    ],
+    "answer": "sunlight",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance"
+  },
+  {
+    "id": 109,
+    "text": "Room for computer must be dust ______.",
+    "options": [
+      "free",
+      "full",
+      "clean",
+      "proof"
+    ],
+    "answer": "free",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance"
+  },
+  {
+    "id": 110,
+    "text": "Never spill ______ on computer system.",
+    "options": [
+      "eatables",
+      "liquids",
+      "dust",
+      "air"
+    ],
+    "answer": "eatables",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance"
+  },
+  {
+    "id": 111,
+    "text": "Clean components to keep good working ______.",
+    "options": [
+      "condition",
+      "speed",
+      "performance",
+      "efficiency"
+    ],
+    "answer": "condition",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components"
+  },
+  {
+    "id": 112,
+    "text": "Plug out cables before ______.",
+    "options": [
+      "cleaning",
+      "using",
+      "plugging",
+      "storing"
+    ],
+    "answer": "cleaning",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components"
+  },
+  {
+    "id": 113,
+    "text": "Use dampened cloth to clean ______.",
+    "options": [
+      "monitor",
+      "keyboard",
+      "mouse",
+      "CPU"
+    ],
+    "answer": "monitor",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components > Monitor"
+  },
+  {
+    "id": 114,
+    "text": "Use compressed air to clean ______.",
+    "options": [
+      "keyboard",
+      "monitor",
+      "mouse",
+      "disk"
+    ],
+    "answer": "keyboard",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components > Keyboard"
+  },
+  {
+    "id": 115,
+    "text": "Clean optical mouse bottom with lint-free ______.",
+    "options": [
+      "cloth",
+      "paper",
+      "brush",
+      "air"
+    ],
+    "answer": "cloth",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Clean Hardware Parts of Computer > Optical Mouse"
+  },
+  {
+    "id": 116,
+    "text": "Never touch lens of digital ______.",
+    "options": [
+      "camera",
+      "monitor",
+      "mouse",
+      "keyboard"
+    ],
+    "answer": "camera",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Clean Hardware Parts of Computer > Digital Camera"
+  },
+  {
+    "id": 117,
+    "text": "Keep optical disk in proper ______.",
+    "options": [
+      "case",
+      "drive",
+      "player",
+      "reader"
+    ],
+    "answer": "case",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Clean Hardware Parts of Computer > Optical Disk"
+  },
+  {
+    "id": 118,
+    "text": "Maintenance schedule includes daily, weekly, monthly, ______ basis.",
+    "options": [
+      "yearly",
+      "hourly",
+      "daily",
+      "weekly"
+    ],
+    "answer": "yearly",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule"
+  },
+  {
+    "id": 119,
+    "text": "Daily: Clean components like keyboard, ______.",
+    "options": [
+      "mouse",
+      "monitor",
+      "CPU",
+      "disk"
+    ],
+    "answer": "mouse",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Daily Basis"
+  },
+  {
+    "id": 120,
+    "text": "Weekly: Backup data and update ______.",
+    "options": [
+      "antivirus",
+      "OS",
+      "software",
+      "hardware"
+    ],
+    "answer": "antivirus",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Weekly Basis"
+  },
+  {
+    "id": 121,
+    "text": "Monthly: Backup hard drive as ______.",
+    "options": [
+      "image",
+      "file",
+      "folder",
+      "disk"
+    ],
+    "answer": "image",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Monthly Basis"
+  },
+  {
+    "id": 122,
+    "text": "Yearly: Get cleaning by ______.",
+    "options": [
+      "professional",
+      "user",
+      "system",
+      "self"
+    ],
+    "answer": "professional",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Yearly Basis"
+  },
+  {
+    "id": 123,
+    "text": "Computer virus is unwanted program to infect ______.",
+    "options": [
+      "files",
+      "systems",
+      "hardware",
+      "networks"
+    ],
+    "answer": "files",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus"
+  },
+  {
+    "id": 124,
+    "text": "Virus transmitted via CDs, pen drive, ______.",
+    "options": [
+      "internet",
+      "keyboard",
+      "mouse",
+      "monitor"
+    ],
+    "answer": "internet",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus"
+  },
+  {
+    "id": 125,
+    "text": "Virus indications: slowdown, pop-ups, ______.",
+    "options": [
+      "crash",
+      "speedup",
+      "update",
+      "install"
+    ],
+    "answer": "crash",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Indications & Effects"
+  },
+  {
+    "id": 126,
+    "text": "Prevent virus: Download from trusted ______ starting with https.",
+    "options": [
+      "websites",
+      "files",
+      "programs",
+      "disks"
+    ],
+    "answer": "websites",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Ways To Prevent Virus"
+  },
+  {
+    "id": 127,
+    "text": "Install antivirus like Avast, ______, Quick Heal.",
+    "options": [
+      "McAfee",
+      "Norton",
+      "AVG",
+      "Kaspersky"
+    ],
+    "answer": "McAfee",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Ways To Prevent Virus > Installation of Antivirus"
+  },
+  {
+    "id": 128,
+    "text": "Scan and clean hard disk using ______.",
+    "options": [
+      "antivirus",
+      "defragmenter",
+      "cleanup",
+      "manager"
+    ],
+    "answer": "antivirus",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Scanning & Cleaning of Hard Disk"
+  },
+  {
+    "id": 129,
+    "text": "Update antivirus for latest virus ______.",
+    "options": [
+      "signature",
+      "definition",
+      "file",
+      "program"
+    ],
+    "answer": "signature",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Update the Antivirus"
+  },
+  {
+    "id": 130,
+    "text": "Temporary files hold data ______ while processing.",
+    "options": [
+      "temporarily",
+      "permanently",
+      "securely",
+      "quickly"
+    ],
+    "answer": "temporarily",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Removing Temporary Files"
+  },
+  {
+    "id": 131,
+    "text": "Remove temporary files using Disk ______.",
+    "options": [
+      "Cleanup",
+      "Defragmenter",
+      "Manager",
+      "Scan"
+    ],
+    "answer": "Cleanup",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Removing Temporary Files"
+  },
+  {
+    "id": 132,
+    "text": "Run %temp% to open Temp ______ and delete.",
+    "options": [
+      "folder",
+      "file",
+      "disk",
+      "drive"
+    ],
+    "answer": "folder",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Removing Temporary Files > Removing Files of Temporary Folder"
+  },
+  {
+    "id": 133,
+    "text": "Disk Defragmentation joins broken file ______.",
+    "options": [
+      "parts",
+      "systems",
+      "disks",
+      "drives"
+    ],
+    "answer": "parts",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Disk Defragmentation"
+  },
+  {
+    "id": 134,
+    "text": "Use Disk ______ utility in Windows.",
+    "options": [
+      "Defragmenter",
+      "Cleanup",
+      "Manager",
+      "Scan"
+    ],
+    "answer": "Defragmenter",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Disk Defragmentation > Performing Disk Defragmentation"
+  },
+  {
+    "id": 135,
+    "text": "Alt+Tab switches between ______.",
+    "options": [
+      "applications",
+      "files",
+      "folders",
+      "systems"
+    ],
+    "answer": "applications",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Useful Windows Shortcuts > Alt+Tab"
+  },
+  {
+    "id": 136,
+    "text": "Win+D switches to ______ screen.",
+    "options": [
+      "desktop",
+      "application",
+      "menu",
+      "taskbar"
+    ],
+    "answer": "desktop",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Useful Windows Shortcuts > Win+D"
+  },
+  {
+    "id": 137,
+    "text": "Win+V shows clipboard ______.",
+    "options": [
+      "history",
+      "content",
+      "items",
+      "files"
+    ],
+    "answer": "history",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Useful Windows Shortcuts > Win+V"
+  },
+  {
+    "id": 138,
+    "text": "Win+G opens XBOX game ______.",
+    "options": [
+      "bar",
+      "app",
+      "menu",
+      "screen"
+    ],
+    "answer": "bar",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Useful Windows Shortcuts > Win+G"
+  },
+  {
+    "id": 139,
+    "text": "Firewall monitors network ______.",
+    "options": [
+      "traffic",
+      "security",
+      "connections",
+      "devices"
+    ],
+    "answer": "traffic",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Firewall"
+  },
+  {
+    "id": 140,
+    "text": "Cookies are small files generated by web ______.",
+    "options": [
+      "server",
+      "browser",
+      "user",
+      "client"
+    ],
+    "answer": "server",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Cookies"
+  },
+  {
+    "id": 141,
+    "text": "Fill in the blank: ICT refers to the tools that synergize the resources of ______ technology.",
+    "options": [
+      "Information",
+      "Communication",
+      "Computer",
+      "Network"
+    ],
+    "answer": "Information",
+    "answerIndex": 0,
+    "topic": "ICT Skills"
+  },
+  {
+    "id": 142,
+    "text": "Computer hardware includes mouse, keyboard, but not ______. ",
+    "options": [
+      "software",
+      "applications",
+      "programs",
+      "operating system"
+    ],
+    "answer": "software",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Hardware"
+  },
+  {
+    "id": 143,
+    "text": "The operating system acts as a messenger between hardware and ______ programs.",
+    "options": [
+      "application",
+      "system",
+      "utility",
+      "control"
+    ],
+    "answer": "application",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System"
+  },
+  {
+    "id": 144,
+    "text": "Fill in the blank: ______ Program regulates the activity of the CPU.",
+    "options": [
+      "Control",
+      "Supervisory",
+      "Service",
+      "Application"
+    ],
+    "answer": "Control",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Control Program"
+  },
+  {
+    "id": 145,
+    "text": "Operating system keeps track of hardware status in ______ Management.",
+    "options": [
+      "Device",
+      "Process",
+      "Memory",
+      "File"
+    ],
+    "answer": "Device",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > Device Management"
+  },
+  {
+    "id": 146,
+    "text": "CUI operating systems do not display graphics and pictures. This statement is ______.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > CUI"
+  },
+  {
+    "id": 147,
+    "text": "GUI operating systems are ______ or icon based.",
+    "options": [
+      "menu",
+      "command",
+      "text",
+      "character"
+    ],
+    "answer": "menu",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Interface > GUI"
+  },
+  {
+    "id": 148,
+    "text": "Fill in the blank: ______ operating system allows only one program at a time.",
+    "options": [
+      "Uni-Processing",
+      "Multi-Processing",
+      "Multi-Tasking",
+      "Distributed"
+    ],
+    "answer": "Uni-Processing",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Processing > Uni-Processing"
+  },
+  {
+    "id": 149,
+    "text": "UNIX was first developed in ______ language.",
+    "options": [
+      "assembly",
+      "C",
+      "Java",
+      "Python"
+    ],
+    "answer": "assembly",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX"
+  },
+  {
+    "id": 150,
+    "text": "Solaris was acquired by ______ in January 2010.",
+    "options": [
+      "Oracle",
+      "Sun",
+      "Google",
+      "Microsoft"
+    ],
+    "answer": "Oracle",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 151,
+    "text": "Windows 11 released on October 5, ______.",
+    "options": [
+      "2021",
+      "2020",
+      "2022",
+      "2019"
+    ],
+    "answer": "2021",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows"
+  },
+  {
+    "id": 152,
+    "text": "Linux kernel code is open source and ______.",
+    "options": [
+      "free",
+      "paid",
+      "proprietary",
+      "commercial"
+    ],
+    "answer": "free",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux"
+  },
+  {
+    "id": 153,
+    "text": "Android 14 released on October 4th, ______.",
+    "options": [
+      "2023",
+      "2022",
+      "2024",
+      "2021"
+    ],
+    "answer": "2023",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 154,
+    "text": "Symbian is maintained by ______.",
+    "options": [
+      "Accenture",
+      "Google",
+      "Apple",
+      "Microsoft"
+    ],
+    "answer": "Accenture",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Symbian"
+  },
+  {
+    "id": 155,
+    "text": "In Windows, Recycle Bin ______ deleted files.",
+    "options": [
+      "restores",
+      "deletes",
+      "creates",
+      "edits"
+    ],
+    "answer": "restores",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons > In Windows"
+  },
+  {
+    "id": 156,
+    "text": "System Tray known as Notification ______.",
+    "options": [
+      "Area",
+      "Bar",
+      "Panel",
+      "Menu"
+    ],
+    "answer": "Area",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > System Tray"
+  },
+  {
+    "id": 157,
+    "text": "Open program by clicking its ______ in menu.",
+    "options": [
+      "name",
+      "icon",
+      "button",
+      "link"
+    ],
+    "answer": "name",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Running an Application"
+  },
+  {
+    "id": 158,
+    "text": "Workspace is area for ______.",
+    "options": [
+      "working",
+      "opening",
+      "closing",
+      "minimizing"
+    ],
+    "answer": "working",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Workspace"
+  },
+  {
+    "id": 159,
+    "text": "FAT used in Pen Drive and ______ Drive.",
+    "options": [
+      "Flash",
+      "Hard",
+      "Solid State",
+      "Optical"
+    ],
+    "answer": "Flash",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > FAT"
+  },
+  {
+    "id": 160,
+    "text": "HTML Document extension is .html or ______. ",
+    "options": [
+      ".htm",
+      ".html",
+      ".xml",
+      ".pdf"
+    ],
+    "answer": ".htm",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > File Extensions"
+  },
+  {
+    "id": 161,
+    "text": "Folders help in ______ files.",
+    "options": [
+      "organizing",
+      "deleting",
+      "creating",
+      "editing"
+    ],
+    "answer": "organizing",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File Management"
+  },
+  {
+    "id": 162,
+    "text": "Clean CPU fan to prevent ______.",
+    "options": [
+      "overheating",
+      "slowdown",
+      "crash",
+      "virus"
+    ],
+    "answer": "overheating",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components"
+  },
+  {
+    "id": 163,
+    "text": "Use anti-static wrist ______ when cleaning.",
+    "options": [
+      "band",
+      "cloth",
+      "brush",
+      "air"
+    ],
+    "answer": "band",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Cleaning the Computer Components"
+  },
+  {
+    "id": 164,
+    "text": "Daily: Delete temporary ______.",
+    "options": [
+      "files",
+      "folders",
+      "programs",
+      "systems"
+    ],
+    "answer": "files",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Daily Basis"
+  },
+  {
+    "id": 165,
+    "text": "Weekly: Use disk ______.",
+    "options": [
+      "defragmenter",
+      "cleanup",
+      "scan",
+      "manager"
+    ],
+    "answer": "defragmenter",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Weekly Basis"
+  },
+  {
+    "id": 166,
+    "text": "Monthly: Uninstall rarely used ______.",
+    "options": [
+      "software",
+      "hardware",
+      "files",
+      "folders"
+    ],
+    "answer": "software",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Monthly Basis"
+  },
+  {
+    "id": 167,
+    "text": "Yearly: Upgrade ______ if required.",
+    "options": [
+      "hardware",
+      "software",
+      "OS",
+      "antivirus"
+    ],
+    "answer": "hardware",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Yearly Basis"
+  },
+  {
+    "id": 168,
+    "text": "Virus can cause loss of ______.",
+    "options": [
+      "files",
+      "speed",
+      "memory",
+      "power"
+    ],
+    "answer": "files",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Indications & Effects"
+  },
+  {
+    "id": 169,
+    "text": "BSOD stands for Blue Screen of ______.",
+    "options": [
+      "Death",
+      "Display",
+      "Desktop",
+      "Drive"
+    ],
+    "answer": "Death",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Indications & Effects"
+  },
+  {
+    "id": 170,
+    "text": "Antivirus examples: Norton, ______.",
+    "options": [
+      "AVG",
+      "McAfee",
+      "Quick Heal",
+      "Avast"
+    ],
+    "answer": "AVG",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Ways To Prevent Virus > Installation of Antivirus"
+  },
+  {
+    "id": 171,
+    "text": "Quick Heal is an ______.",
+    "options": [
+      "antivirus",
+      "OS",
+      "browser",
+      "game"
+    ],
+    "answer": "antivirus",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Scanning & Cleaning of Hard Disk"
+  },
+  {
+    "id": 172,
+    "text": "Temporary files removed using %temp% ______.",
+    "options": [
+      "command",
+      "tool",
+      "utility",
+      "program"
+    ],
+    "answer": "command",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Removing Temporary Files"
+  },
+  {
+    "id": 173,
+    "text": "Disk Defragmentation reduces empty memory ______.",
+    "options": [
+      "fragments",
+      "blocks",
+      "sectors",
+      "tracks"
+    ],
+    "answer": "fragments",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Disk Defragmentation"
+  },
+  {
+    "id": 174,
+    "text": "Win+G for recording screen ______.",
+    "options": [
+      "activity",
+      "video",
+      "audio",
+      "image"
+    ],
+    "answer": "activity",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Useful Windows Shortcuts > Win+G"
+  },
+  {
+    "id": 175,
+    "text": "Firewall eliminates unwanted ______.",
+    "options": [
+      "traffic",
+      "files",
+      "programs",
+      "viruses"
+    ],
+    "answer": "traffic",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Firewall"
+  },
+  {
+    "id": 176,
+    "text": "Cookies store data specific to client or ______.",
+    "options": [
+      "website",
+      "server",
+      "browser",
+      "user"
+    ],
+    "answer": "website",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Cookies"
+  },
+  {
+    "id": 177,
+    "text": "Fill in the blank: The operating system provides an ______ to the user.",
+    "options": [
+      "interface",
+      "input",
+      "output",
+      "process"
+    ],
+    "answer": "interface",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Functions > User Interface"
+  },
+  {
+    "id": 178,
+    "text": "Multi-user OS permits hundreds of concurrent ______.",
+    "options": [
+      "users",
+      "processes",
+      "programs",
+      "tasks"
+    ],
+    "answer": "users",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Classification > Number of Users > Multi-user"
+  },
+  {
+    "id": 179,
+    "text": "UNIX contributed to development of ______.",
+    "options": [
+      "internet",
+      "computer",
+      "mobile",
+      "network"
+    ],
+    "answer": "internet",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > UNIX"
+  },
+  {
+    "id": 180,
+    "text": "Solaris 11 introduced in August ______.",
+    "options": [
+      "2010",
+      "2005",
+      "2015",
+      "2020"
+    ],
+    "answer": "2010",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Solaris"
+  },
+  {
+    "id": 181,
+    "text": "Windows supports latest graphics and ______.",
+    "options": [
+      "multimedia",
+      "network",
+      "security",
+      "file"
+    ],
+    "answer": "multimedia",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > Microsoft Windows > Features"
+  },
+  {
+    "id": 182,
+    "text": "Linux backbone of many major computing ______.",
+    "options": [
+      "centers",
+      "systems",
+      "networks",
+      "devices"
+    ],
+    "answer": "centers",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Operating Systems > GNU-Linux"
+  },
+  {
+    "id": 183,
+    "text": "Mobile OS combine PC features with touch screen, ______.",
+    "options": [
+      "Bluetooth",
+      "WiFi",
+      "GPS",
+      "Camera"
+    ],
+    "answer": "Bluetooth",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems"
+  },
+  {
+    "id": 184,
+    "text": "Android has large community of ______.",
+    "options": [
+      "developers",
+      "users",
+      "testers",
+      "designers"
+    ],
+    "answer": "developers",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Android"
+  },
+  {
+    "id": 185,
+    "text": "Symbian integration with communication and ______.",
+    "options": [
+      "PIM",
+      "GUI",
+      "CUI",
+      "API"
+    ],
+    "answer": "PIM",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Mobile Operating Systems > Symbian"
+  },
+  {
+    "id": 186,
+    "text": "Desktop includes taskbar, icons, ______.",
+    "options": [
+      "links",
+      "files",
+      "folders",
+      "programs"
+    ],
+    "answer": "links",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Desktop"
+  },
+  {
+    "id": 187,
+    "text": "Select icon by ______ on it.",
+    "options": [
+      "clicking",
+      "double clicking",
+      "right clicking",
+      "dragging"
+    ],
+    "answer": "clicking",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Icons"
+  },
+  {
+    "id": 188,
+    "text": "Panel/Taskbar contains System Tray, Quick ______.",
+    "options": [
+      "Launch",
+      "Start",
+      "Menu",
+      "Bar"
+    ],
+    "answer": "Launch",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Common Terms > Panel/Taskbar"
+  },
+  {
+    "id": 189,
+    "text": "Applications can be opened ______.",
+    "options": [
+      "simultaneously",
+      "sequentially",
+      "individually",
+      "separately"
+    ],
+    "answer": "simultaneously",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Running an Application"
+  },
+  {
+    "id": 190,
+    "text": "Horizontal scroll bar moves ______-right.",
+    "options": [
+      "left",
+      "up",
+      "down",
+      "vertical"
+    ],
+    "answer": "left",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > Basic Components of Interface Screen > Scroll Bars"
+  },
+  {
+    "id": 191,
+    "text": "File System organizes information ______.",
+    "options": [
+      "systematically",
+      "randomly",
+      "alphabetically",
+      "numerically"
+    ],
+    "answer": "systematically",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System"
+  },
+  {
+    "id": 192,
+    "text": "PDF extension is ______. ",
+    "options": [
+      ".pdf",
+      ".doc",
+      ".txt",
+      ".odt"
+    ],
+    "answer": ".pdf",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > File Extensions"
+  },
+  {
+    "id": 193,
+    "text": "Disk Management shows ______ of hard disk.",
+    "options": [
+      "file system",
+      "size",
+      "capacity",
+      "speed"
+    ],
+    "answer": "file system",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer System > Operating System > File System > Check File System"
+  },
+  {
+    "id": 194,
+    "text": "Never ______ the battery.",
+    "options": [
+      "overcharge",
+      "undercharge",
+      "charge",
+      "discharge"
+    ],
+    "answer": "overcharge",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Daily Basis"
+  },
+  {
+    "id": 195,
+    "text": "Monthly: Change ______ frequently.",
+    "options": [
+      "passwords",
+      "files",
+      "folders",
+      "programs"
+    ],
+    "answer": "passwords",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Computer Care & Maintenance > Preparing Maintenance Schedule > Monthly Basis"
+  },
+  {
+    "id": 196,
+    "text": "Viruses ______ by themselves.",
+    "options": [
+      "replicate",
+      "delete",
+      "create",
+      "edit"
+    ],
+    "answer": "replicate",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus"
+  },
+  {
+    "id": 197,
+    "text": "Unusual network ______ sign of virus.",
+    "options": [
+      "activity",
+      "speed",
+      "connection",
+      "traffic"
+    ],
+    "answer": "activity",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Indications & Effects"
+  },
+  {
+    "id": 198,
+    "text": "Antivirus helps recover lost ______.",
+    "options": [
+      "data",
+      "files",
+      "programs",
+      "systems"
+    ],
+    "answer": "data",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Protecting Computer Against Virus > Ways To Prevent Virus > Installation of Antivirus"
+  },
+  {
+    "id": 199,
+    "text": "Disk Cleanup deletes temporary internet ______.",
+    "options": [
+      "files",
+      "folders",
+      "programs",
+      "systems"
+    ],
+    "answer": "files",
+    "answerIndex": 0,
+    "topic": "ICT Skills > Removing Temporary Files"
+  }
+]
